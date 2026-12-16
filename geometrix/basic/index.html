@@ -36,9 +36,9 @@
       var buildUrl = "Build";
       var config = {
         arguments: [],
-        dataUrl: buildUrl + "/basic.data.unityweb?v=8",
-        frameworkUrl: buildUrl + "/basic.framework.js.unityweb?v=8",
-        codeUrl: buildUrl + "/basic.wasm.unityweb?v=8",
+        dataUrl: buildUrl + "/basic.data.unityweb?v=9",
+        frameworkUrl: buildUrl + "/basic.framework.js.unityweb?v=9",
+        codeUrl: buildUrl + "/basic.wasm.unityweb?v=9",
         streamingAssetsUrl: "StreamingAssets",
         companyName: "DISSIPL",
         productName: "Geometrix",
@@ -47,7 +47,7 @@
       };
 
       var script = document.createElement("script");
-      script.src = buildUrl + "/basic.loader.js?v=8";
+      script.src = buildUrl + "/basic.loader.js?v=9";
       script.onload = function () {
         createUnityInstance(canvas, config, function (progress) {
           document.querySelector("#fill").style.width = 100 * progress + "%";
