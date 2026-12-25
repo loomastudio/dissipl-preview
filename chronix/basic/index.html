@@ -36,9 +36,9 @@
       var buildUrl = "Build";
       var config = {
         arguments: [],
-        dataUrl: buildUrl + "/basic.data.unityweb?v=2",
-        frameworkUrl: buildUrl + "/basic.framework.js.unityweb?v=2",
-        codeUrl: buildUrl + "/basic.wasm.unityweb?v=2",
+        dataUrl: buildUrl + "/basic.data.unityweb?v=3",
+        frameworkUrl: buildUrl + "/basic.framework.js.unityweb?v=3",
+        codeUrl: buildUrl + "/basic.wasm.unityweb?v=3",
         streamingAssetsUrl: "StreamingAssets",
         companyName: "DISSIPL",
         productName: "Chrono'Mobile",
@@ -47,7 +47,7 @@
       };
 
       var script = document.createElement("script");
-      script.src = buildUrl + "/basic.loader.js?v=2";
+      script.src = buildUrl + "/basic.loader.js?v=3";
       script.onload = function () {
         createUnityInstance(canvas, config, function (progress) {
           document.querySelector("#fill").style.width = 100 * progress + "%";
